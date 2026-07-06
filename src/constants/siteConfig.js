@@ -1,7 +1,7 @@
 export const SECTION_IDS = ["Introduction", "Projects", "Contact"];
 
 export const RESUME_URL =
-  "https://drive.google.com/file/d/1yK1G0qghXy1ME60rd0w-HErW9nOHoDs9/view?usp=sharing";
+  "https://drive.google.com/file/d/1PwMGN6KOdKjpe4VzZHm-uvY_zk0xLKsX/view?usp=sharing";
 
 export const CONTACT = {
   emails: ["saaketh1001@gmail.com", "ssodanapalli@umass.edu"],
