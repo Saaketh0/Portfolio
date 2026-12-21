@@ -21,3 +21,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Temporary local text edits
+.portfolio-text-edits.json
+project-descriptions.local.json
